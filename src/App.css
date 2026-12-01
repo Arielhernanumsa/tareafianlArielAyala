@@ -1,0 +1,22 @@
+body { background: #f4faf4; font-family: 'Segoe UI', sans-serif; margin: 0; }
+.sitio { max-width: 1000px; margin: 0 auto; background: #fff; box-shadow: 0 0 12px #0003; }
+.titulo { background: #b71c1c; color: #fff; text-align: center; padding: 20px; }
+.titulo h1 { margin: 0; }
+.titulo p { margin: 4px 0 0; }
+.menu { display: flex; flex-wrap: wrap; justify-content: center; background: #1b5e20; }
+.menu a { color: #fff; text-decoration: none; padding: 12px 20px; }
+.menu a:hover, .menu a.activo { background: #2e7d32; border-bottom: 3px solid gold; }
+.cuerpo { display: flex; flex-wrap: wrap; min-height: 400px; }
+.contenido { flex: 3; min-width: 280px; padding: 24px; }
+.redes { flex: 1; min-width: 180px; background: #e8f5e9; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+.redes a { color: #1b5e20; text-decoration: none; font-weight: 600; }
+.redes a:hover { color: #b71c1c; }
+.footer { background: #b71c1c; color: #fff; text-align: center; padding: 14px; }
+.fila-tarjetas { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 20px; }
+.tarjeta { flex: 1; min-width: 200px; border: 2px solid #1b5e20; border-radius: 12px; padding: 16px; text-align: center; background: #fffde7; }
+.tarjeta-emoji { font-size: 48px; }
+.grilla { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.grilla img { width: 100%; border-radius: 10px; transition: transform .2s; }
+.grilla img:hover { transform: scale(1.05); }
+.contador { font-size: 96px; font-weight: bold; color: #b71c1c; }
+@media (max-width: 600px) { .grilla { grid-template-columns: repeat(2, 1fr); } }
